@@ -53,7 +53,7 @@ export default function Hero({ start }) {
           animate={anim}
         >
           <span className="tick" aria-hidden />
-          09LABS <i>//</i> FOUNDED BY OBI EMMANUEL
+          09LABS <i>//</i> SOFTWARE &amp; AI STUDIO
         </motion.p>
 
         <h1 className="hero-title reveal-lines">
@@ -72,8 +72,8 @@ export default function Hero({ start }) {
           initial="hidden"
           animate={anim}
         >
-          I create scalable apps, smart automation, AI-powered systems,
-          and premium digital experiences.
+          09LABS is a software &amp; AI studio. We turn hard problems into scalable apps,
+          smart automation, and AI-powered systems that feel like the future.
         </motion.p>
 
         <motion.div
@@ -83,13 +83,13 @@ export default function Hero({ start }) {
           animate={anim}
         >
           <Magnetic>
-            <button className="btn btn--primary" onClick={() => scrollToId('#work')} data-hover>
-              <span className="btn-dot" aria-hidden /> Explore the work
+            <button className="btn btn--primary" onClick={() => scrollToId('#contact')} data-hover>
+              <span className="btn-dot" aria-hidden /> Start a project
             </button>
           </Magnetic>
           <Magnetic>
-            <button className="btn btn--ghost" onClick={() => scrollToId('#contact')} data-hover>
-              Open a channel
+            <button className="btn btn--ghost" onClick={() => scrollToId('#work')} data-hover>
+              See our work
             </button>
           </Magnetic>
         </motion.div>

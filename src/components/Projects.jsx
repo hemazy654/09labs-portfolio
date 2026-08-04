@@ -53,6 +53,23 @@ function Terminal({ cmd, lines }) {
 
 const PROJECTS = [
   {
+    slug: 'ARCHVISION',
+    name: 'ARCHVISION',
+    tagline: 'AI-native 3D architectural design, in the browser',
+    problem: 'Architectural design is locked behind heavyweight desktop CAD — expensive, hard to learn, and impossible to open on a phone or share as a quick walkthrough.',
+    solution: 'A production PWA to draft floor plans in 2D, view them in cinematic 3D, walk through them in first person, and generate whole layouts with AI — installable and offline-capable.',
+    stack: ['Next.js 15', 'TypeScript', 'Three.js', 'Claude AI', 'Supabase'],
+    metrics: [['2D → 3D', 'live design'], ['first-person', 'walkthrough'], ['AI', 'layout generation']],
+    accent: '#8b7bff',
+    term: {
+      cmd: 'generate  "2-bed apartment, 65m²"',
+      lines: ['Claude Opus → structured layout ✓',
+              '  rooms: living · kitchen · 2 bed · bath',
+              '  walls 24   doors 6   windows 8',
+              '# rendered in 3D — walkable in first person'],
+    },
+  },
+  {
     slug: 'ocenstar-artworks',
     name: 'Ocenstar Artworks',
     tagline: 'Portfolio site for a Lagos design studio',
@@ -368,9 +385,9 @@ export default function Projects() {
       <div className="container">
         <SectionHeading
           index="04"
-          code="SELECTED WORK"
-          lines={['Real systems,', 'real source.']}
-          blurb="Shipped products and open-source engineering — live client sites and machine-learning repositories alike. Every preview is real, and every card links to the thing itself."
+          code="WHAT WE SHIP"
+          lines={['Systems we design,', 'build, and ship.']}
+          blurb="From client platforms to open-source engineering — the studio's work, shipped. Every preview is real, and every card links to the thing itself."
         />
         <div className="proj-list">
           {PROJECTS.map((p, i) => <ProjectRow p={p} i={i} key={p.slug} />)}

@@ -5,12 +5,10 @@ import { EASE } from '../lib/ui'
 import { BRAND } from '../lib/brand'
 
 const LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Certs', href: '#credentials' },
+  { label: 'What we build', href: '#capabilities' },
   { label: 'Work', href: '#work' },
   { label: 'Process', href: '#process' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '#about' },
 ]
 
 export default function Navbar({ start }) {
@@ -65,15 +63,13 @@ export default function Navbar({ start }) {
             ))}
           </ul>
           <a
-            className="nav-status"
-            href={BRAND.whatsapp}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Open for work — message on WhatsApp"
+            className="nav-cta"
+            href="#contact"
+            onClick={(e) => go(e, '#contact')}
+            aria-label="Start a project"
             data-hover
           >
-            <span className="dot" aria-hidden />
-            <span>Open for work</span>
+            Start a project <span className="nav-cta-arr" aria-hidden>→</span>
           </a>
           <button
             className="nav-burger"
@@ -112,8 +108,8 @@ export default function Navbar({ start }) {
                 </motion.div>
               ))}
             </nav>
-            <a className="m-cta" href={BRAND.whatsapp} target="_blank" rel="noreferrer" onClick={() => setOpen(false)} data-hover>
-              <span className="dot" aria-hidden /> Open for work — message on WhatsApp
+            <a className="m-cta" href="#contact" onClick={(e) => go(e, '#contact')} data-hover>
+              <span className="dot" aria-hidden /> Start a project
             </a>
             <div className="m-foot mono">09LABS — BUILDING INTELLIGENT SYSTEMS</div>
           </motion.div>

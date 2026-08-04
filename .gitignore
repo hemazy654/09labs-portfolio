@@ -5,3 +5,10 @@ dist
 
 .env
 .env.local
+
+# agent / editor tooling
+.claude/
+.agents/
+.codex/
+.mcp.json
+skills-lock.json
