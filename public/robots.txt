@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://09labs.com.ng/sitemap.xml

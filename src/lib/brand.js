@@ -12,6 +12,8 @@ export const BRAND = {
   whatsapp: 'https://wa.me/2348081814297',
   linkedin: 'https://www.linkedin.com/in/obi-emmanuel-1b9198365',
   github: 'https://github.com/hemazy654',
+  instagram: 'https://www.instagram.com/09labs',
+  x: 'https://x.com/09_labs',
   logo,
   profile,
 }

@@ -164,6 +164,14 @@ export default function Contact() {
                     GitHub
                     <span>GH / SOURCE ↗</span>
                   </a>
+                  <a className="social-link" href={BRAND.x} target="_blank" rel="noreferrer" data-hover>
+                    X
+                    <span>@09_LABS ↗</span>
+                  </a>
+                  <a className="social-link" href={BRAND.instagram} target="_blank" rel="noreferrer" data-hover>
+                    Instagram
+                    <span>@09LABS ↗</span>
+                  </a>
                 </div>
               </TiltCard>
             </FadeUp>
